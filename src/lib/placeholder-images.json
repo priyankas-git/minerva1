@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "landing-hero",
+      "description": "A cozy library with warm lighting",
+      "imageUrl": "https://images.unsplash.com/photo-1575438922952-8ebd22b0bc1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaWJyYXJ5JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzYyODcwNTc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "library interior"
+    },
+    {
+      "id": "great-gatsby",
+      "description": "Book cover for The Great Gatsby",
+      "imageUrl": "https://images.unsplash.com/photo-1617594572270-5157e61449b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhcnQlMjBkZWNvfGVufDB8fHx8MTc2MjkwNTc2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "art deco"
+    },
+    {
+      "id": "pride-prejudice",
+      "description": "Book cover for Pride and Prejudice",
+      "imageUrl": "https://images.unsplash.com/photo-1718658667241-3669dbc8b621?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZWdlbmN5JTIwZXJhfGVufDB8fHx8MTc2Mjg3MDEyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "regency era"
+    },
+    {
+      "id": "harry-potter-sorcerer",
+      "description": "Book cover for Harry Potter and the Sorcerer's Stone",
+      "imageUrl": "https://images.unsplash.com/photo-1594845222889-c20e5b48fb53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYW50YXN5JTIwY2FzdGxlfGVufDB8fHx8MTc2Mjk0ODI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy castle"
+    },
+    {
+      "id": "lightning-thief",
+      "description": "Book cover for The Lightning Thief",
+      "imageUrl": "https://images.unsplash.com/photo-1694635994523-609fd83b2029?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxncmVlayUyMG15dGhvbG9neXxlbnwwfHx8fDE3NjI5NTIxNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "greek mythology"
+    },
+    {
+      "id": "hunger-games",
+      "description": "Book cover for The Hunger Games",
+      "imageUrl": "https://images.unsplash.com/photo-1759063876151-fe4ce4d8b313?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZHlzdG9waWFuJTIwZnV0dXJlfGVufDB8fHx8MTc2MjkwMjI0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dystopian future"
+    },
+    {
+      "id": "study-scarlet",
+      "description": "Book cover for A Study in Scarlet",
+      "imageUrl": "https://images.unsplash.com/photo-1577729550434-c761d69944a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dmljdG9yaWFuJTIwbG9uZG9ufGVufDB8fHx8MTc2Mjk2MDU2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "victorian london"
+    },
+    {
+      "id": "1984",
+      "description": "Book cover for 1984",
+      "imageUrl": "https://images.unsplash.com/photo-1618908839493-516deaa83c79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMHN1cnZlaWxsYW5jZXxlbnwwfHx8fDE3NjI5NjA1NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract surveillance"
+    },
+    {
+      "id": "steve-jobs",
+      "description": "Book cover for Steve Jobs",
+      "imageUrl": "https://images.unsplash.com/photo-1552660838-53fe2fc30717?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyOTYwNTYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist portrait"
+    }
+  ]
 }
