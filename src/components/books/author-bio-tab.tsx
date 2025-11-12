@@ -24,7 +24,7 @@ export function AuthorBioTab({ authorName }: AuthorBioTabProps) {
         toast({
           variant: 'destructive',
           title: 'Error',
-          description: 'Could not generate author bio.',
+          description: 'Could not generate author bio. The AI model may be overloaded. Please try again later.',
         });
       }
     });

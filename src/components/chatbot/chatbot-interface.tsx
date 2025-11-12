@@ -48,7 +48,7 @@ export function ChatbotInterface() {
         toast({
           variant: 'destructive',
           title: 'Error',
-          description: 'Could not get a response from the character.',
+          description: 'Could not get a response. The AI model may be overloaded. Please try again later.',
         });
         setMessages(prev => prev.slice(0, -1)); // Remove user message if API fails
       }

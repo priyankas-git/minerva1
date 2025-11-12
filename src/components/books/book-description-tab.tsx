@@ -24,7 +24,7 @@ export function BookDescriptionTab({ bookTitle }: BookDescriptionTabProps) {
         toast({
           variant: 'destructive',
           title: 'Error',
-          description: 'Could not generate book description.',
+          description: 'Could not generate book description. The AI model may be overloaded. Please try again later.',
         });
       }
     });

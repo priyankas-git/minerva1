@@ -27,8 +27,13 @@ export type GenerateBookDescriptionOutput = z.infer<
 
 export async function generateBookDescription(
   input: GenerateBookDescriptionInput
-): Promise<GenerateBookDescriptionOutput> {
-  return generateBookDescriptionFlow(input);
+): Promise<GenerateBookDescriptionOutput | null> {
+  try {
+    return await generateBookDescriptionFlow(input);
+  } catch (error) {
+    console.error('Error in generateBookDescription flow:', error);
+    return null;
+  }
 }
 
 const prompt = ai.definePrompt({

@@ -21,8 +21,13 @@ const GenerateAuthorBioOutputSchema = z.object({
 });
 export type GenerateAuthorBioOutput = z.infer<typeof GenerateAuthorBioOutputSchema>;
 
-export async function generateAuthorBio(input: GenerateAuthorBioInput): Promise<GenerateAuthorBioOutput> {
-  return generateAuthorBioFlow(input);
+export async function generateAuthorBio(input: GenerateAuthorBioInput): Promise<GenerateAuthorBioOutput | null> {
+    try {
+        return await generateAuthorBioFlow(input);
+    } catch (error) {
+        console.error('Error in generateAuthorBio flow:', error);
+        return null;
+    }
 }
 
 const prompt = ai.definePrompt({

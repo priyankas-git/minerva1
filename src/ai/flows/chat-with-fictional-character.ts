@@ -12,17 +12,22 @@ import {z} from 'genkit';
 
 const ChatWithCharacterInputSchema = z.object({
   characterName: z.string().describe('The name of the fictional character to chat with.'),
-  userMessage: z.string().describe('The user\u2019s message to the fictional character.'),
+  userMessage: z.string().describe('The user’s message to the fictional character.'),
 });
 export type ChatWithCharacterInput = z.infer<typeof ChatWithCharacterInputSchema>;
 
 const ChatWithCharacterOutputSchema = z.object({
-  characterResponse: z.string().describe('The fictional character\u2019s response to the user message.'),
+  characterResponse: z.string().describe('The fictional character’s response to the user message.'),
 });
 export type ChatWithCharacterOutput = z.infer<typeof ChatWithCharacterOutputSchema>;
 
-export async function chatWithCharacter(input: ChatWithCharacterInput): Promise<ChatWithCharacterOutput> {
-  return chatWithCharacterFlow(input);
+export async function chatWithCharacter(input: ChatWithCharacterInput): Promise<ChatWithCharacterOutput | null> {
+  try {
+    return await chatWithCharacterFlow(input);
+  } catch (error) {
+    console.error('Error in chatWithCharacter flow:', error);
+    return null;
+  }
 }
 
 const characterChatPrompt = ai.definePrompt({
