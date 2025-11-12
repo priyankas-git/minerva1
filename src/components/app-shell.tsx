@@ -12,14 +12,14 @@ import {
 } from '@/components/ui/sidebar';
 import Link from 'next/link';
 import { Logo } from '@/components/logo';
-import { Book, Bookmark, Bot, Clapperboard, Trophy, User } from 'lucide-react';
+import { Book, Bookmark, Bot, Clapperboard, Heart, Trophy, User } from 'lucide-react';
 import { Button } from './ui/button';
 import { UserDataProvider } from '@/contexts/user-data-provider';
 
 const navItems = [
   { href: '/dashboard', icon: Book, label: 'Recommendations' },
   { href: '/toread', icon: Bookmark, label: 'To-Read List' },
-  { href: '/favorites', icon: Trophy, label: 'Favorites' },
+  { href: '/favorites', icon: Heart, label: 'Favorites' },
   { href: '/adaptations', icon: Clapperboard, label: 'Adaptations' },
   { href: '/challenges', icon: Trophy, label: 'Challenges' },
   { href: '/chatbot', icon: Bot, label: 'Chat with a Character' },

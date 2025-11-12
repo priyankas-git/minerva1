@@ -1,6 +1,5 @@
 'use client';
 
-import { AppShell } from '@/components/app-shell';
 import { useUserData } from '@/hooks/use-user-data';
 import { challenges } from '@/lib/data';
 import { BadgeCard } from '@/components/challenges/badge-card';
@@ -34,7 +33,7 @@ export default function ChallengesPage() {
   }, [completedBooks]);
 
   return (
-    <AppShell>
+    <>
       <div className="space-y-4">
         <h1 className="font-headline text-3xl font-bold">Reading Challenges</h1>
         <p className="text-muted-foreground">
@@ -52,6 +51,6 @@ export default function ChallengesPage() {
           ))}
         </div>
       </div>
-    </AppShell>
+    </>
   );
 }

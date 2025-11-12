@@ -1,4 +1,3 @@
-import { AppShell } from '@/components/app-shell';
 import { BookCard } from '@/components/books/book-card';
 import { books } from '@/lib/data';
 
@@ -6,7 +5,7 @@ export default function AdaptationsPage() {
   const adaptationBooks = books.filter(book => book.isAdaptation);
 
   return (
-    <AppShell>
+    <>
       <div className="space-y-4">
         <h1 className="font-headline text-3xl font-bold">Book-to-Screen Adaptations</h1>
         <p className="text-muted-foreground">
@@ -28,6 +27,6 @@ export default function AdaptationsPage() {
           </div>
         )}
       </div>
-    </AppShell>
+    </>
   );
 }

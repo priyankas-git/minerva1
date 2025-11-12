@@ -1,9 +1,8 @@
 'use client';
 
-import { AppShell } from '@/components/app-shell';
 import { BookCard } from '@/components/books/book-card';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
+import { Card } from '@/components/ui/card';
 import { useUserData } from '@/hooks/use-user-data';
 import { useToast } from '@/hooks/use-toast';
 import { Check, Bookmark } from 'lucide-react';
@@ -22,7 +21,7 @@ export default function ToReadPage() {
   };
 
   return (
-    <AppShell>
+    <>
       <div className="space-y-4">
         <h1 className="font-headline text-3xl font-bold">To-Read List</h1>
         <p className="text-muted-foreground">
@@ -58,6 +57,6 @@ export default function ToReadPage() {
           </div>
         )}
       </div>
-    </AppShell>
+    </>
   );
 }

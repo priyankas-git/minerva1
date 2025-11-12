@@ -1,6 +1,5 @@
 'use client';
 
-import { AppShell } from '@/components/app-shell';
 import { BookCard } from '@/components/books/book-card';
 import { useUserData } from '@/hooks/use-user-data';
 import { Card } from '@/components/ui/card';
@@ -12,7 +11,7 @@ export default function FavoritesPage() {
   const { userData } = useUserData();
 
   return (
-    <AppShell>
+    <>
       <div className="space-y-4">
         <h1 className="font-headline text-3xl font-bold">Favorite Books</h1>
         <p className="text-muted-foreground">
@@ -42,6 +41,6 @@ export default function FavoritesPage() {
           </div>
         )}
       </div>
-    </AppShell>
+    </>
   );
 }

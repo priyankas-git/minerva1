@@ -1,9 +1,8 @@
-import { AppShell } from '@/components/app-shell';
 import { ChatbotInterface } from '@/components/chatbot/chatbot-interface';
 
 export default function ChatbotPage() {
   return (
-    <AppShell>
+    <>
       <div className="space-y-4">
         <h1 className="font-headline text-3xl font-bold">Chat with a Fictional Character</h1>
         <p className="text-muted-foreground">
@@ -13,6 +12,6 @@ export default function ChatbotPage() {
       <div className="mt-8">
         <ChatbotInterface />
       </div>
-    </AppShell>
+    </>
   );
 }

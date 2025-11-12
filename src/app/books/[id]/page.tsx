@@ -1,5 +1,4 @@
 import { notFound } from 'next/navigation';
-import { AppShell } from '@/components/app-shell';
 import { books, authors, genres } from '@/lib/data';
 import { BookDetailsClient } from '@/components/books/book-details-client';
 
@@ -25,9 +24,7 @@ export default function BookPage({ params }: BookPageProps) {
   const bookGenres = genres.filter(g => book.genreIds.includes(g.id));
 
   return (
-    <AppShell>
-      <BookDetailsClient book={book} author={author} bookGenres={bookGenres} />
-    </AppShell>
+    <BookDetailsClient book={book} author={author} bookGenres={bookGenres} />
   );
 }
 
