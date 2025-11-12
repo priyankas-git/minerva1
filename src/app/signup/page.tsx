@@ -1,4 +1,4 @@
-import { SignupForm } from '@/components/auth/signup-form';
+import { SignupFormClient } from '@/components/auth/signup-form-client';
 import { Logo } from '@/components/logo';
 
 export default function SignupPage() {
@@ -8,7 +8,7 @@ export default function SignupPage() {
         <Logo className="h-16 w-16 text-primary" />
         <h1 className="font-headline text-4xl font-bold">Join Minerva Reads</h1>
       </div>
-      <SignupForm />
+      <SignupFormClient />
     </div>
   );
 }
