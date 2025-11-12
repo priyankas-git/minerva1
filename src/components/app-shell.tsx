@@ -70,7 +70,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                          <Logo className="w-8 h-8 text-primary" />
                          <span className="font-headline text-lg font-semibold">Minerva Reads</span>
                     </div>
-                    <SidebarTrigger asChild>
+                    <SidebarTrigger>
                         <Button variant="ghost" size="icon" />
                     </SidebarTrigger>
                 </header>
