@@ -1,5 +1,5 @@
 import type { Book, Author, Genre, FictionalCharacter, Challenge } from './types';
-import { Bookworm, Film, Compass, Feather } from 'lucide-react';
+import { BookOpen, Film, Compass, Award } from 'lucide-react';
 
 export const genres: Genre[] = [
   { id: 1, name: 'Classic' },
@@ -128,7 +128,7 @@ export const challenges: Challenge[] = [
         title: 'Bookworm',
         description: 'Read 3 books.',
         goal: 3,
-        badgeIcon: Bookworm,
+        badgeIcon: BookOpen,
     },
     {
         id: 2,
@@ -149,6 +149,6 @@ export const challenges: Challenge[] = [
         title: 'Quick Start',
         description: 'Finish your first book.',
         goal: 1,
-        badgeIcon: Feather,
+        badgeIcon: Award,
     }
 ];
