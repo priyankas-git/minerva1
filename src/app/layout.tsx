@@ -3,7 +3,7 @@ import { Toaster } from "@/components/ui/toaster"
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Minerva Reads',
+  title: 'Minerva',
   description: 'Your personal guide to the world of literature.',
 };
 

@@ -26,7 +26,7 @@ export default function Home() {
           <CardHeader className="flex flex-col items-center gap-4">
             <Logo className="h-20 w-20 text-primary" />
             <h1 className="font-headline text-5xl md:text-7xl font-bold text-foreground">
-              Minerva Reads
+              Minerva
             </h1>
           </CardHeader>
           <CardContent className="flex flex-col items-center gap-6">

@@ -33,7 +33,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <SidebarHeader className="p-4">
             <div className="flex items-center gap-2">
               <Logo className="w-8 h-8 text-primary" />
-              <span className="font-headline text-lg font-semibold">Minerva Reads</span>
+              <span className="font-headline text-lg font-semibold">Minerva</span>
             </div>
           </SidebarHeader>
           <SidebarContent>
@@ -68,7 +68,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 <header className="flex items-center justify-between md:hidden mb-4">
                     <div className="flex items-center gap-2">
                          <Logo className="w-8 h-8 text-primary" />
-                         <span className="font-headline text-lg font-semibold">Minerva Reads</span>
+                         <span className="font-headline text-lg font-semibold">Minerva</span>
                     </div>
                     <SidebarTrigger>
                         <Button variant="ghost" size="icon" />

@@ -3,56 +3,220 @@
     {
       "id": "landing-hero",
       "description": "A cozy library with warm lighting",
-      "imageUrl": "https://images.unsplash.com/photo-1575438922952-8ebd22b0bc1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaWJyYXJ5JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzYyODcwNTc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://static.vecteezy.com/system/resources/previews/053/543/600/large_2x/modern-library-with-vibrant-shelves-holding-numerous-books-illuminated-by-soft-blue-and-orange-lights-photo.jpg",
       "imageHint": "library interior"
     },
     {
       "id": "great-gatsby",
       "description": "Book cover for The Great Gatsby",
-      "imageUrl": "https://images.unsplash.com/photo-1617594572270-5157e61449b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhcnQlMjBkZWNvfGVufDB8fHx8MTc2MjkwNTc2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://m.media-amazon.com/images/I/71ptoyWH8dL._UF1000,1000_QL80_.jpg",
       "imageHint": "art deco"
     },
     {
       "id": "pride-prejudice",
       "description": "Book cover for Pride and Prejudice",
-      "imageUrl": "https://images.unsplash.com/photo-1718658667241-3669dbc8b621?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZWdlbmN5JTIwZXJhfGVufDB8fHx8MTc2Mjg3MDEyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://m.media-amazon.com/images/I/91eKRbuhgaL._AC_UF1000,1000_QL80_.jpg",
       "imageHint": "regency era"
     },
     {
       "id": "harry-potter-sorcerer",
       "description": "Book cover for Harry Potter and the Sorcerer's Stone",
-      "imageUrl": "https://images.unsplash.com/photo-1594845222889-c20e5b48fb53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYW50YXN5JTIwY2FzdGxlfGVufDB8fHx8MTc2Mjk0ODI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://m.media-amazon.com/images/I/81DI+BAN2SL._AC_UF1000,1000_QL80_.jpg",
       "imageHint": "fantasy castle"
     },
     {
       "id": "lightning-thief",
       "description": "Book cover for The Lightning Thief",
-      "imageUrl": "https://images.unsplash.com/photo-1694635994523-609fd83b2029?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxncmVlayUyMG15dGhvbG9neXxlbnwwfHx8fDE3NjI5NTIxNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://m.media-amazon.com/images/I/812npLxPhmL._UF1000,1000_QL80_.jpg",
       "imageHint": "greek mythology"
     },
     {
       "id": "hunger-games",
       "description": "Book cover for The Hunger Games",
-      "imageUrl": "https://images.unsplash.com/photo-1759063876151-fe4ce4d8b313?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZHlzdG9waWFuJTIwZnV0dXJlfGVufDB8fHx8MTc2MjkwMjI0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://m.media-amazon.com/images/I/61I24wOsn8L.jpg",
       "imageHint": "dystopian future"
     },
     {
       "id": "study-scarlet",
       "description": "Book cover for A Study in Scarlet",
-      "imageUrl": "https://images.unsplash.com/photo-1577729550434-c761d69944a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dmljdG9yaWFuJTIwbG9uZG9ufGVufDB8fHx8MTc2Mjk2MDU2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://m.media-amazon.com/images/I/7157q9DRYxL._AC_UF1000,1000_QL80_.jpg",
       "imageHint": "victorian london"
+    },
+    {
+      "id": "sherlock-holmes",
+      "description": "Book cover for The Adventures of Sherlock Holmes",
+      "imageUrl": "https://m.media-amazon.com/images/I/81tNnqcHxlL._AC_UF1000,1000_QL80_.jpg",
+      "imageHint": "pipe"
     },
     {
       "id": "1984",
       "description": "Book cover for 1984",
-      "imageUrl": "https://images.unsplash.com/photo-1618908839493-516deaa83c79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMHN1cnZlaWxsYW5jZXxlbnwwfHx8fDE3NjI5NjA1NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://m.media-amazon.com/images/I/81qZ5kGMQ1L._AC_UF1000,1000_QL80_.jpg",
       "imageHint": "abstract surveillance"
     },
     {
       "id": "steve-jobs",
       "description": "Book cover for Steve Jobs",
-      "imageUrl": "https://images.unsplash.com/photo-1552660838-53fe2fc30717?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyOTYwNTYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://cdn.prod.website-files.com/659d508b6c4d0c10e7f62648/659d508b6c4d0c10e7f62715_book-main-02.jpg",
       "imageHint": "minimalist portrait"
+    },
+    {
+      "id": "good-girls-guide",
+      "description": "Book cover for Good Girls Guide to Murder",
+      "imageUrl": "https://devontrevarrowflaherty.com/wp-content/uploads/2023/11/good-girls-guide-to-murder.jpg",
+      "imageHint": "book cover"
+    },
+    {
+      "id": "peril-at-endhouse",
+      "description": "Book cover for Peril at Endhouse",
+      "imageUrl": "https://shopratnaonline.com/wp-content/uploads/2022/03/Peril-at-End-House-Poirot.webp",
+      "imageHint": "end house"
+    },
+    {
+      "id": "i-hope-this-doesnt-find-you",
+      "description": "Book cover for I Hope This Doesnt Find You", 
+      "imageUrl": "https://m.media-amazon.com/images/I/71hoKsVjAxL.jpg",
+      "imageHint": "locker"
+    },
+    {
+      "id": "murder-on-the-orient-express",
+      "description": "Book cover for Murder on the Orient Express",
+      "imageUrl": "https://m.media-amazon.com/images/I/71ihbKf67RL.jpg", 
+      "imageHint": "train"
+    },
+    {
+      "id": "it",
+      "description": "Book cover for IT", 
+      "imageUrl": "https://m.media-amazon.com/images/I/61AOXej00vL._AC_UF1000,1000_QL80_.jpg",
+      "imageHint": "clown"
+    },
+    {
+      "id": "the-dead-zone",
+      "description": "Book cover for The Dead Zone", 
+      "imageUrl": "https://m.media-amazon.com/images/I/71m4+NblQhL._AC_UF1000,1000_QL80_.jpg",
+      "imageHint": "hand"
+    },
+    {
+      "id": "frankenstein",
+      "description": "Book cover for Frankenstein",
+      "imageUrl": "https://m.media-amazon.com/images/I/51znJvFiPcL._UF1000,1000_QL80_.jpg",
+      "imageHint": "frank"
+    },
+    {
+      "id": "divergent",
+      "description": "Book cover for Divergent",
+      "imageUrl": "https://m.media-amazon.com/images/I/51+SBD9WsuL._AC_UF1000,1000_QL80_.jpg",
+      "imageHint": "divergent"
+    },
+    {
+      "id": "five-survive",
+      "description": "Book cover for Five Survive",
+      "imageUrl": "https://m.media-amazon.com/images/I/81nfHds5U4L.jpg",
+      "imageHint": "five"
+    },
+    {
+      "id": "not-quite-dead-yet",
+      "description": "Book cover for Five Survive",
+      "imageUrl": "https://m.media-amazon.com/images/I/81lmti+m5bL.jpg",
+      "imageHint": "dead"
+    },
+    {
+      "id": "rachel-price",
+      "description": "Book cover for The Reappearnce of Rachel Price",
+      "imageUrl": "https://m.media-amazon.com/images/I/81WytnOi97L.jpg",
+      "imageHint": "movie"
+    },
+    {
+      "id": "the-alchemist",
+      "description": "Book cover for The Alchemist",
+      "imageUrl": "https://m.media-amazon.com/images/I/81FPzmB5fgL.jpg",
+      "imageHint": "alchemist"
+    },
+    {
+      "id": "red-white-and-royal-blue",
+      "description": "Book cover for Red, White and Royal Blue",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdoW7rEK94KxMyL1JNvc4QIASRfAUg7sD6-w&s",
+      "imageHint": "gay"
+    },
+    {
+      "id": "the-inheritance-games",
+      "description": "Book cover for The Inhertiance Games",
+      "imageUrl": "https://m.media-amazon.com/images/I/91ELakTxSZL._AC_UF1000,1000_QL80_.jpg",
+      "imageHint": "games"
+    },
+    {
+      "id": "never-lie",
+      "description": "Book cover for Never Lie",
+      "imageUrl": "https://m.media-amazon.com/images/I/81ymiTDHtLL._AC_UF1000,1000_QL80_.jpg",
+      "imageHint": "couch"
+    },
+    {
+      "id": "the-teacher",
+      "description": "Book cover The Teacher",
+      "imageUrl": "https://m.media-amazon.com/images/I/81-awZkzwFL._AC_UF1000,1000_QL80_.jpg",
+      "imageHint": "apple"
+    },
+    {
+      "id": "the-housemaid",
+      "description": "Book cover for The Housemaid",
+      "imageUrl": "https://m.media-amazon.com/images/I/81G1WltKQGL._AC_UF1000,1000_QL80_.jpg",
+      "imageHint": "keyhole"
+    },
+    {
+      "id": "one-of-us-is-lying",
+      "description": "Book cover for One of Us is Lying",
+      "imageUrl": "https://m.media-amazon.com/images/I/81zg-g7uqAL._UF1000,1000_QL80_.jpg",
+      "imageHint": "face"
+    },
+    {
+      "id": "shadow-and-bone",
+      "description": "Book cover for Shadow and Bone",
+      "imageUrl": "https://m.media-amazon.com/images/I/91Y5O0z7IEL.jpg",
+      "imageHint": "shadow"
+    },
+    {
+      "id": "ballad-of-songbirds-and-snakes",
+      "description": "Book cover for Ballad of Songbirds and Snakes",
+      "imageUrl": "https://m.media-amazon.com/images/I/61lSH0gv5WL._AC_UF1000,1000_QL80_.jpg",
+      "imageHint": "songbirds"
+    },
+    {
+      "id": "sunrise-on-the-reaping",
+      "description": "Book cover for Sunrise on the Reaping",
+      "imageUrl": "https://m.media-amazon.com/images/I/71mC7kMhg6L.jpg",
+      "imageHint": "lenore"
+    },
+    {
+      "id": "silent-patient",
+      "description": "Book cover for The Silent Patient",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO9Ac-dksv63ckQO3sWflcrXeEQ1hyA8AV6Q&s",
+      "imageHint": "patient"
+    },
+    {
+      "id": "where-the-crawdads-sing",
+      "description": "Book cover for The Silent Patient",
+      "imageUrl": "https://m.media-amazon.com/images/I/81e+mSqZvnL.jpg",
+      "imageHint": "crawdads"
+    },
+    {
+      "id": "little-women",
+      "description": "Book cover for Little Women",
+      "imageUrl": "https://m.media-amazon.com/images/I/91ORJa-xI9L._UF1000,1000_QL80_.jpg",
+      "imageHint": "women"
+    },
+    {
+      "id": "sam",
+      "description": "Book cover for You've Reached Sam",
+      "imageUrl": "https://m.media-amazon.com/images/I/81Vr8bJrqBL.jpg",
+      "imageHint": "barrier"
+    },
+    {
+      "id": "chronicles-of-narnia",
+      "description": "Book cover for Chronicles of Narnia",
+      "imageUrl": "https://m.media-amazon.com/images/I/81IsNyKSOmL.jpg",
+      "imageHint": "lion"
     }
+
+
   ]
 }
